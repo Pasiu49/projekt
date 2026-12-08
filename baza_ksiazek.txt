@@ -1,0 +1,20 @@
+Wiedźmin: Ostatnie życzenie;Andrzej Sapkowski;Fantasy, Przygoda, Dark Fantasy
+Duma i uprzedzenie;Jane Austen;Romans, Klasyka, Dramat
+1984;George Orwell;Sci-Fi, Dystopia, Thriller polityczny
+Diuna;Frank Herbert;Sci-Fi, Przygoda, Space Opera
+Zbrodnia i kara;Fiodor Dostojewski;Klasyka, Dramat, Psychologiczny
+Hobbit;J.R.R. Tolkien;Fantasy, Przygoda, Klasyka
+Lśnienie;Stephen King;Horror, Thriller, Psychologiczny
+Mały Książę;Antoine de Saint-Exupéry;Klasyka, Baśń, Filozoficzny
+Władca Pierścieni: Drużyna Pierścienia;J.R.R. Tolkien;Fantasy, Przygoda, Epicka
+Mistrz i Małgorzata;Michaił Bułhakow;Klasyka, Satyra, Realizm magiczny
+Solaris;Stanisław Lem;Sci-Fi, Filozoficzny, Psychologiczny
+Imię róży;Umberto Eco;Kryminał, Historyczna, Tajemnica
+Gra o tron;George R.R. Martin;Fantasy, Polityczna, Przygoda
+Cień wiatru;Carlos Ruiz Zafón;Tajemnica, Dramat, Historyczna
+Harry Potter i Kamień Filozoficzny;J.K. Rowling;Fantasy, Przygoda, Młodzieżowa
+Kod Leonarda da Vinci;Dan Brown;Thriller, Tajemnica, Przygoda
+Droga;Cormac McCarthy;Postapo, Dramat, Survival
+Problem trzech ciał;Cixin Liu;Sci-Fi, Hard Sci-Fi, Tajemnica
+Neuromancer;William Gibson;Sci-Fi, Cyberpunk, Akcja
+Sherlock Holmes: Studium w szkarłacie;Arthur Conan Doyle;Kryminał, Klasyka, Detektywistyczna

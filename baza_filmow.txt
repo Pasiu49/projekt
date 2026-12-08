@@ -1,0 +1,20 @@
+Incepcja;Christopher Nolan;Sci-Fi, Akcja, Thriller
+Skazani na Shawshank;Frank Darabont;Dramat, Kryminał, Klasyka
+Ojciec chrzestny;Francis Ford Coppola;Kryminał, Dramat, Gangsterski
+Parasite;Bong Joon-ho;Dramat, Thriller, Czarna komedia
+Blade Runner 2049;Denis Villeneuve;Sci-Fi, Neo-noir, Dramat
+Whiplash;Damien Chazelle;Dramat, Muzyczny, Psychologiczny
+Pulp Fiction;Quentin Tarantino;Kryminał, Czarna komedia, Akcja
+Spirited Away;Hayao Miyazaki;Animacja, Fantasy, Przygoda
+Matrix;Lana Wachowski, Lilly Wachowski;Sci-Fi, Akcja, Cyberpunk
+Interstellar;Christopher Nolan;Sci-Fi, Dramat, Przygoda
+Mroczny Rycerz;Christopher Nolan;Akcja, Kryminał, Thriller
+Gladiator;Ridley Scott;Historyczny, Akcja, Dramat
+Siedem;David Fincher;Thriller, Kryminał, Tajemnica
+Milczenie owiec;Jonathan Demme;Thriller, Kryminał, Psychologiczny
+Zielona mila;Frank Darabont;Dramat, Fantasy, Kryminał
+Forrest Gump;Robert Zemeckis;Dramat, Romans, Komedia
+Władca Pierścieni: Drużyna Pierścienia;Peter Jackson;Fantasy, Przygoda, Akcja
+Pianista;Roman Polański;Biograficzny, Dramat, Wojenny
+Diuna;Denis Villeneuve;Sci-Fi, Przygoda, Dramat
+Chłopcy z ferajny;Martin Scorsese;Biograficzny, Kryminał, Dramat
